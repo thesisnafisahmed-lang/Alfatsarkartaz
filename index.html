@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Alfat Sarkar portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of an industrial and production engineering student, drawn like an engineering drawing sheet in cream and dark navy. Visitors see an annotated portrait, watch a firefighting robot assemble itself and come apart in an exploded view, click a factory floor to start fires that a small simulated robot puts out, read a year-by-year schedule, open a one-page CV, and copy contact details. Also called an online CV, resume site or personal website.">
+<meta name="claude:search" content="Personal portfolio website of an industrial and production engineering student, in cream and dark navy, styled like a drawing sheet. Visitors see an annotated portrait, watch a firefighting robot assemble itself and come apart in an exploded view, click a factory floor to start fires that a small simulated robot puts out, read a year-by-year schedule, enlarge project and team photos, open a one-page CV, and copy contact details. Also called an online CV, resume site or personal website.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Alfat Sarkar, Industrial and Production Engineering undergraduate at AUST, Dhaka.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,500;100,600;112,700;112,800&display=swap">
@@ -16,6 +16,7 @@ h1,h2,h3{font-stretch:112%;font-weight:700;line-height:1.08;margin:0;text-wrap:b
 footer .btn:hover{background:var(--navy)!important;color:var(--cream)!important}.btn.fill,.btn:hover{background:var(--cream);color:var(--navy);border-color:var(--cream)}.btn.fill:hover{background:var(--deep)}
 .w{display:inline-block;overflow:hidden;padding:.06em 0 .14em;margin:-.06em 0 -.14em;vertical-align:top}.w i{display:inline-block;font-style:normal}.wait .w i{transform:translateY(115%)}.in-view .w i{animation:word .75s var(--d,0ms) cubic-bezier(.2,.8,.2,1) backwards}@keyframes word{from{transform:translateY(115%)}}
 .up.wait{opacity:0}.up.in-view{animation:lift .7s var(--d,0ms) ease-out backwards}@keyframes lift{from{opacity:0;transform:translateY(22px)}}
+.ph{margin:0}.ph button{display:block;width:100%;padding:0;border:0;background:var(--navy);overflow:hidden;cursor:zoom-in}.ph img{width:100%;height:auto;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.ph button:hover img{transform:scale(1.04)}.ph figcaption{padding-top:10px;font-weight:600;font-size:16px;line-height:1.35}
 @media print{.wait,.wait .w i{opacity:1!important;transform:none!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body id="top">
@@ -49,10 +50,11 @@ h1{font-size:clamp(46px,7vw,84px);font-weight:800;line-height:.98}.say{display:g
 .part,.bot{margin:0;background:#fdfaf2;color:var(--navy)}.part img{width:100%;height:clamp(100px,12vw,150px);object-fit:contain;mix-blend-mode:multiply}.part{padding:8px 8px 10px;transition:transform .8s cubic-bezier(.6,0,.2,1),opacity .6s}.part figcaption{font-weight:600;font-size:16px;text-align:center;line-height:1.25}
 .bot{grid-column:2;grid-row:1/4;position:relative;z-index:2;padding:16px}.bot img{width:100%;height:auto;mix-blend-mode:multiply}.bot figcaption{border-top:1.5px solid var(--navy);padding-top:12px;margin-top:8px}
 .l{grid-column:1}.r{grid-column:3}.shut .part{transform:translate(var(--x),var(--y)) scale(.25);opacity:0}
-@media(max-width:680px){.stage{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.bot{grid-column:1/-1;grid-row:1}.part{grid-column:auto}.part img{height:84px}.part figcaption{font-size:14px}}
+.made{margin:clamp(40px,5vw,64px) 0 20px;font-size:clamp(26px,3vw,34px)}.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.shots img{aspect-ratio:1.54}
+@media(max-width:680px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.shots>:first-child{grid-column:1/-1}.stage{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.bot{grid-column:1/-1;grid-row:1}.part{grid-column:auto}.part img{height:84px}.part figcaption{font-size:14px}}
 </style>
 <main>
-<section class="band navy" id="robot"><div class="in"><div class="rh"><div><h2>A robot that finds a fire and puts it out</h2><p>My course project for Product Design Sessional: an automatic firefighting robot that detects and extinguishes fire by itself. It runs on crawler tracks and carries its own water tank.</p></div><button class="btn" id="asm" aria-pressed="false">Assemble robot</button></div>
+<section class="band navy" id="robot"><div class="in"><div class="rh"><div><h2>A robot that finds a fire and puts it out</h2><p>Our team's course project for Product Design Sessional: an automatic firefighting robot that detects and extinguishes fire by itself. It runs on crawler tracks and carries its own water tank.</p></div><button class="btn" id="asm" aria-pressed="false">Assemble robot</button></div>
 <div class="stage" id="stage">
 <figure class="bot"><img src="img/robot.webp" alt="3D CAD model of the tracked firefighting robot with its water tank on top" width="642" height="454"><figcaption><h3>Fire Fighting Robot</h3><p>Complete 3D model, with its six main structural parts around it.</p></figcaption></figure>
 <figure class="part l"><img src="img/tank.webp" alt="CAD model of the water tank"><figcaption>Water tank</figcaption></figure>
@@ -61,7 +63,8 @@ h1{font-size:clamp(46px,7vw,84px);font-weight:800;line-height:.98}.say{display:g
 <figure class="part r"><img src="img/bracket.webp" alt="CAD model of the tilt bracket"><figcaption>Tilt bracket</figcaption></figure>
 <figure class="part l"><img src="img/crawler.webp" alt="CAD model of the crawler track"><figcaption>Crawler</figcaption></figure>
 <figure class="part r"><img src="img/wheel.webp" alt="CAD model of the toothed driving wheel"><figcaption>Driving wheel</figcaption></figure>
-</div></div></section>
+</div>
+<h3 class="made">From CAD model to finished robot</h3><div class="shots"><figure class="ph "><button aria-label="Enlarge photo: The finished robot with my project team"><img src="img/robot-team.webp" alt="Alfat Sarkar with two teammates, one of them holding the tracked robot" width="1280" height="960" loading="lazy"></button><figcaption>The finished robot with my project team</figcaption></figure><figure class="ph "><button aria-label="Enlarge photo: The real robot up close"><img src="img/robot-real.webp" alt="Close view of the real robot with crawler tracks, wiring and a clear water container" width="700" height="520" loading="lazy"></button><figcaption>The real robot up close</figcaption></figure><figure class="ph "><button aria-label="Enlarge photo: IPE Product Showcasing, Fall 2024"><img src="img/showcase.webp" alt="Large group photo of students and teachers under the title IPE Product Showcasing, Fall 24" width="1280" height="827" loading="lazy"></button><figcaption>IPE Product Showcasing, Fall 2024</figcaption></figure></div></div></section>
 
 <style>
 .sim{background:var(--deep)}.sim canvas{display:block;width:100%;height:clamp(340px,42vw,460px);border:2px solid var(--navy);cursor:crosshair;touch-action:manipulation;background:var(--cream)}
@@ -73,7 +76,7 @@ h1{font-size:clamp(46px,7vw,84px);font-weight:800;line-height:.98}.say{display:g
 <p style="margin-top:14px;color:#43506f;font-size:15px">A simplified simulation of the idea, not the software that ran on the real robot.</p></div></section>
 
 <style>
-.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:32px}.proj article{display:grid;gap:10px;align-content:start}.pic{background:var(--deep);width:100%;height:auto;aspect-ratio:1.7}.tag{font-weight:600;color:var(--mid)}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:32px}.proj article{display:grid;gap:10px;align-content:start}.lift img{aspect-ratio:1.7}.pic{background:var(--deep);width:100%;height:auto;aspect-ratio:1.7}.tag{font-weight:600;color:var(--mid)}
 @media(max-width:680px){.proj{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="projects"><div class="in"><h2>Also on my workbench</h2><div class="proj">
@@ -84,42 +87,43 @@ h1{font-size:clamp(46px,7vw,84px);font-weight:800;line-height:.98}.say{display:g
 <path d="M388 200 412 200 428 226V262H372V226Z" fill="#24407a"/><path d="M388 200H412L402 214Z" fill="#fffaf0"/><rect x="340" y="262" width="120" height="26" fill="#0d1b3a"/>
 <path d="M330 0V44L362 78" fill="none" stroke="#24407a" stroke-width="16" stroke-linejoin="round"/><path d="M354 84 370 70 382 92 374 98Z" fill="#0d1b3a"/><path d="M380 96 366 194 424 194Z" fill="#fff" opacity=".6"/><g fill="#24407a"><circle cx="386" cy="124" r="4"/><circle cx="394" cy="150" r="5"/><circle cx="384" cy="168" r="4"/><circle cx="406" cy="178" r="4"/></g>
 <path d="M410 200q26 4 22 20t18 14" fill="none" stroke="#3a4a66" stroke-width="4"/><g font-family="Barlow,Arial" font-weight="600" font-size="18" fill="#0d1b3a"><text x="402" y="58">Oil mist nozzle</text><text x="430" y="115">Titanium alloy bar</text><text x="468" y="284">Cutting tool</text></g></svg><p class="tag">Undergraduate thesis, ongoing</p><h3>Castor and cottonseed oil as a cutting fluid for titanium</h3><p>Performance evaluation of a castor and cottonseed oil blend as an MQL (minimum quantity lubrication) cutting fluid in turning of titanium alloy Ti-6Al-4V.</p></article>
-<article><svg class="pic" viewBox="0 0 420 260" role="img" aria-label="Illustration of a sofa raised by a furniture lifter"><rect y="212" width="420" height="48" fill="#d9cba9"/><path d="M130 62q0-20 20-20H324q20 0 20 20V120H130Z" fill="#24407a"/><rect x="108" y="96" width="256" height="62" rx="14" fill="#3a5a99"/><path d="M108 136H364V146Q364 158 350 158H122Q108 158 108 146Z" fill="#16294f"/><path d="M132 158H146V176H132ZM326 158H340V176H326Z" fill="#3a4a66"/><path d="M40 62 104 186H206" fill="none" stroke="#0d1b3a" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/><path d="M30 48 44 72" stroke="#24407a" stroke-width="20" stroke-linecap="round"/><circle cx="104" cy="196" r="18" fill="#0d1b3a"/><circle cx="104" cy="196" r="7" fill="#b9c2d3"/><rect x="314" y="176" width="40" height="36" fill="#3a4a66"/><path d="M384 170V92M370 108 384 90 398 108" fill="none" stroke="#0d1b3a" stroke-width="7"/></svg><p class="tag">Course project, Ergonomics Product Design</p><h3>Ergonomic furniture lifter</h3><p>Designed a lifter for moving furniture. Ranked 1st in the poster presentation.</p></article>
-</div><p style="margin-top:22px;color:var(--mut);font-size:15px">These two pictures are illustrations, not photographs of the actual work.</p></div></section>
+<article><figure class="ph lift"><button aria-label="Enlarge CAD model of the furniture lifter"><img src="img/lifter.webp" alt="CAD model of the furniture lifter: a T-handle, long lever, two wheels and a flat lifting plate" width="1138" height="666" loading="lazy"></button></figure><p class="tag">Course project, Ergonomics Product Design</p><h3>Ergonomic furniture lifter</h3><p>A hand lever with a T-handle, two wheels and a flat plate that slides under furniture. Ranked 1st in the poster presentation.</p></article>
+</div><p style="margin-top:22px;color:var(--mut);font-size:15px">The lathe picture is an illustration. The furniture lifter is the actual CAD model.</p></div></section>
 
 <style>
-.time{background:var(--deep)}.gantt{margin-top:28px}.yrs,.row{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:center}.yrs>div{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));font-weight:600;font-size:14px}
+.time{background:var(--deep)}.gantt{margin-top:28px}.wide1{margin-top:36px}.wide1 img{aspect-ratio:2/1;object-position:50% 45%}.yrs,.row{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:center}.yrs>div{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));font-weight:600;font-size:14px}
 .row{border-top:1px solid #bfae88;padding:14px 0}.row b{display:block;font-size:18px;line-height:1.25}.row small{font-size:15px;color:#43506f}.lane{height:36px;background:repeating-linear-gradient(90deg,#bfae88 0 1px,transparent 1px calc(100%/9));position:relative}
 .lane i{position:absolute;top:3px;bottom:3px;background:repeating-linear-gradient(135deg,#0d1b3a 0 3px,#f5ecd8 3px 9px);border:2px solid #0d1b3a}.lane i.e{background:var(--navy)}.go .lane i{animation:grow 1.1s cubic-bezier(.2,.7,.2,1) backwards;transform-origin:left}@keyframes grow{from{transform:scaleX(0)}}
 @media(max-width:680px){.yrs>:first-child{display:none}.yrs,.row{grid-template-columns:minmax(0,1fr);gap:8px}.yrs>div{font-size:13px}}
 </style>
-<section class="band time" id="timeline"><div class="in"><h2>My production schedule, 2019 to 2027</h2><p style="margin-top:12px">Solid bars are study and training, striped bars are volunteer roles. Bars cover the calendar years or month listed.</p><div class="gantt" id="gantt"></div></div></section>
+<section class="band time" id="timeline"><div class="in"><h2>My production schedule, 2019 to 2027</h2><p style="margin-top:12px">Solid bars are study and training, striped bars are volunteer roles. Bars cover the calendar years or month listed.</p><div class="gantt" id="gantt"></div><figure class="ph wide1"><button aria-label="Enlarge photo: One-week industrial attachment at BITAC, February 2025"><img src="img/bitac.webp" alt="Group of students with instructors in front of a workshop entrance" width="1280" height="840" loading="lazy"></button><figcaption>One-week industrial attachment at BITAC, February 2025</figcaption></figure></div></section>
 
 <style>
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:start}.bags{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:7px 4px;margin-top:28px}.bags svg{width:100%}.go svg{animation:pop .4s backwards}@keyframes pop{from{opacity:0;transform:translateY(8px)}}
 .nums{display:grid;grid-template-columns:auto auto auto;gap:16px;margin-top:28px;line-height:1.35}.nums strong{display:block;font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.1}
-.roles{display:grid;gap:24px}.roles>div+div{border-top:1px solid var(--nl);padding-top:22px}.roles ul{margin:8px 0 0;padding-left:20px}.roles li{margin:5px 0}
+.roles{display:grid;gap:24px}.roles>div+div{border-top:1px solid var(--nl);padding-top:22px}.withpic{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px}.roles ul{margin:8px 0 0;padding-left:20px}.roles li{margin:5px 0}
+@media(max-width:900px){.withpic{grid-template-columns:minmax(0,1fr)}.withpic .ph{max-width:360px}}
 @media(max-width:680px){.split{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band navy" id="volunteering"><div class="in split"><div><h2>More than 100 bags of blood arranged for people in need</h2><div class="bags" id="bags" role="img" aria-label="One hundred drawn blood bags"></div>
 <div class="nums"><div><strong>12</strong>times I donated blood</div><div><strong>10</strong>unions with free health camps</div><div><strong>10,000</strong>members in the network's group</div></div></div>
 <div class="roles"><div><h3>Event Management Secretary</h3><p>AUST Blood Donation Club, 2023–2025</p><ul><li>Planned and managed club events</li><li>Coordinated people and tasks to run events smoothly</li></ul></div>
-<div><h3>Organizing Secretary</h3><p>Bangladesh Blood Network, 2021–2024</p><ul><li>With the team, held free health camps across Pabna Sadar Upazila, with blood pressure checks and blood grouping</li><li>Took part in blanket and iftar distribution</li><li>The network held many seminars on blood donation and blood-related diseases</li></ul></div>
+<div class="withpic"><figure class="ph "><button aria-label="Enlarge photo: At a Bangladesh Blood Network program"><img src="img/bbn.webp" alt="Alfat Sarkar holding a Bangla poster on nutrition in pregnancy in front of a Bangladesh Blood Network banner" width="600" height="800" loading="lazy"></button><figcaption>At a Bangladesh Blood Network program</figcaption></figure><div><h3>Organizing Secretary</h3><p>Bangladesh Blood Network, 2021–2024</p><ul><li>With the team, held free health camps across Pabna Sadar Upazila, with blood pressure checks and blood grouping</li><li>Took part in blanket and iftar distribution</li><li>The network held many seminars on blood donation and blood-related diseases</li></ul></div></div>
 <div><h3>Co-Founder, Forum24</h3><p>Flood relief initiative, August 2024</p><ul><li>Raised funds and distributed relief to people affected by the 2024 floods in Bangladesh</li></ul></div></div></div></section>
 
 <style>
-.award{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start}.award h2+p{margin-top:12px}.list{margin:0;padding:0;list-style:none}.list li{border-top:1px solid var(--line);padding:13px 0}.list b{display:block}
+.award{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start}.champ{margin-top:44px}.award h2+p{margin-top:12px}.list{margin:0;padding:0;list-style:none}.list li{border-top:1px solid var(--line);padding:13px 0}.list b{display:block}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:clamp(48px,6vw,76px)}.two h2{font-size:32px;margin-bottom:18px}
 @media(max-width:680px){.award,.two{grid-template-columns:minmax(0,1fr);gap:32px}}
 </style>
 <section class="band" id="achievements"><div class="in"><div class="award"><div><h2>Volunteer of the Year 2023, Pabna District</h2><p>Award presented by the Deputy Commissioner (DC).</p></div>
-<ul class="list"><li><b>Cricket champion</b>AUST IPE Cricket Mania Season 4</li><li><b>Cricket runner-up</b>AUST IPE Cricket Mania Season 3</li><li><b>Football champion</b>IPE Soccer Mania Season 7</li></ul></div>
+<ul class="list"><li><b>Cricket champion</b>AUST IPE Cricket Mania Season 4</li><li><b>Cricket runner-up</b>AUST IPE Cricket Mania Season 3</li><li><b>Football champion</b>IPE Soccer Mania Season 7</li></ul></div><figure class="ph champ"><button aria-label="Enlarge photo: Champions, AUST IPE Cricket Mania Season 4"><img src="img/champions.webp" alt="Cricket team posing together under the word Champions" width="1280" height="719" loading="lazy"></button><figcaption>Champions, AUST IPE Cricket Mania Season 4</figcaption></figure>
 <div class="two"><div><h2>What I bring</h2><ul class="list"><li><b>Leadership</b>Team coordination, people management</li><li><b>Organizing</b>Event planning and management</li><li><b>Interpersonal</b>Teamwork, communication in Bangla and English</li><li><b>Software</b>SolidWorks (2D, 3D), Excel (working knowledge), Microsoft Word (basic)</li></ul></div>
 <div><h2>Where I want to work</h2><ul class="list"><li><b>Supply chain management and logistics</b></li><li><b>Procurement and inventory management</b></li><li><b>Production planning and control</b></li><li><b>Operations and quality management</b></li></ul></div></div></div></section>
 <style>
 .cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}.sheet{padding:0;border:0;background:none;cursor:zoom-in;transform:rotate(-2deg);box-shadow:14px 14px 0 var(--mid);transition:transform .35s,box-shadow .35s;justify-self:center;width:min(100%,430px)}.sheet:hover{transform:none;box-shadow:6px 6px 0 var(--mid)}.sheet img{width:100%;height:auto}
 .cvt{display:grid;gap:18px}.cvt .btn{justify-self:start}.li{display:block;border:2px solid var(--cream);padding:20px 22px;text-decoration:none;margin-top:14px;transition:background .25s,color .25s}.li:hover{background:var(--cream);color:var(--navy)}.li b{display:block;font-size:23px;font-weight:700}.li span{overflow-wrap:anywhere}
-dialog{border:0;padding:0;background:#fff;width:min(94vw,900px);max-height:92vh;overflow:auto}dialog::backdrop{background:rgba(6,12,28,.85)}dialog img{width:100%;height:auto}dialog .btn{position:sticky;top:10px;float:right;margin:10px;z-index:1;background:var(--navy);color:var(--cream);border-color:var(--navy)}
+#big{width:min(94vw,1280px)}#big img{max-height:88vh;object-fit:contain;background:var(--navy)}dialog{border:0;padding:0;background:#fff;width:min(94vw,900px);max-height:92vh;overflow:auto}dialog::backdrop{background:rgba(6,12,28,.85)}dialog img{width:100%;height:auto}dialog .btn{position:sticky;top:10px;float:right;margin:10px;z-index:1;background:var(--navy);color:var(--cream);border-color:var(--navy)}
 @media(max-width:680px){.cv{grid-template-columns:minmax(0,1fr);gap:40px}.sheet{width:82%}}
 </style>
 <section class="band navy" id="cv"><div class="in cv"><button class="sheet" id="open1" aria-label="Open my CV full size"><img src="img/cv.webp" alt="One-page CV of Alfat Sarkar" width="1076" height="1521"></button>
@@ -127,6 +131,7 @@ dialog{border:0;padding:0;background:#fff;width:min(94vw,900px);max-height:92vh;
 <a class="li" href="https://www.linkedin.com/in/alfat-sarkar-taz-58894b457" target="_blank" rel="noopener"><b>Connect with me on LinkedIn</b><span>linkedin.com/in/alfat-sarkar-taz-58894b457</span></a></div></div>
 <dialog id="full" aria-label="Full CV"><button class="btn" id="shutcv">Close</button><img src="img/cv.webp" alt="Full one-page CV of Alfat Sarkar" width="1076" height="1521"></dialog></section>
 
+<dialog id="big" aria-label="Enlarged photo"><button class="btn" id="shutbig">Close</button><img id="bigimg" src="img/robot-team.webp" alt="" loading="lazy"></dialog>
 </main>
 
 <style>
@@ -193,6 +198,11 @@ const fit=new ResizeObserver(size);fit.observe(cv);
 let lit=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const first=new IntersectionObserver(e=>{if(e[0].isIntersecting&&!lit){lit=true;first.disconnect();if(!n&&!fires.length)add(w*.72,h*.7)}},{threshold:.5});first.observe(cv);
 }
+{ // Photo viewer
+const d=document.getElementById('big'),m=document.getElementById('bigimg');
+for(const b of document.querySelectorAll('.ph button'))b.onclick=()=>{const i=b.querySelector('img');m.src=i.src;m.alt=i.alt;d.showModal()};
+document.getElementById('shutbig').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()};
+}
 { // CV viewer
 const d=document.getElementById('full'),o=()=>d.showModal();open1.onclick=o;open2.onclick=o;shutcv.onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()};
 if(location.hostname.endsWith('github.io'))document.getElementById('pdf').hidden=false; // file downloads are blocked inside claude.ai
@@ -201,7 +211,7 @@ if(location.hostname.endsWith('github.io'))document.getElementById('pdf').hidden
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
 const cut=(e,by,gap)=>{const t=e.textContent;let n=0;e.setAttribute('aria-label',t);e.innerHTML=t.split(' ').map(w=>`<span class="w" aria-hidden="true">${by==='l'?[...w].map(x=>`<i style="--d:${n++*gap}ms">${x}</i>`).join(''):`<i style="--d:${n++*gap}ms">${w}</i>`}</span>`).join(' ')};
 cut(document.querySelector('h1'),'l',55);document.querySelector('h1').classList.add('in-view');
-const hs=[...document.querySelectorAll('h2')],ps=[...document.querySelectorAll('main .band p:not(.bar p):not(figcaption p),main li,main article h3,.roles h3,.row,.li,.ways div')];
+const hs=[...document.querySelectorAll('h2')],ps=[...document.querySelectorAll('main .band p:not(.bar p):not(figcaption p),main li,main article h3,.roles h3,.row,.li,.ph,.made,.ways div')];
 hs.forEach(e=>{cut(e,'w',70);e.classList.add('wait')});ps.forEach(e=>e.classList.add('wait','up'));
 const count=e=>{const to=+e.textContent.replace(/\D/g,''),t0=performance.now(),f=t=>{const p=Math.min(1,Math.max(0,(t-t0)/1300));e.textContent=Math.round(to*(1-(1-p)**3)).toLocaleString('en-US');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
 const look=new IntersectionObserver(es=>{let i=0;for(const {isIntersecting:v,target:e} of es)if(v){look.unobserve(e);if(e.matches('.nums strong')){count(e);continue}e.style.setProperty('--d',i++*70+'ms');e.classList.remove('wait');e.classList.add('in-view')}},{rootMargin:'0px 0px -6% 0px'});
